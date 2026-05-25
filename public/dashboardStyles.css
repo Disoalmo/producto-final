@@ -1,0 +1,119 @@
+body{
+    background-color: rgb(226, 226, 235);
+}
+
+#contenido{
+    display: flex;
+}
+
+#main {
+    border: solid black 2px;
+    width: 30%;
+    height: 300px;
+    text-align: center;
+    margin: 15px;
+}
+
+h3{
+    font-size: 20px;
+}
+
+#instructions {
+    margin-bottom: 40px;
+}
+
+#file-input {
+  display: none;
+}
+
+.input-botton {
+background-color: #007bff;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-family: sans-serif;
+  transition: background-color 0.3s;
+}
+
+.input-botton:hover {
+  background-color: #0056b3;
+}
+
+#submit{
+    background-color: #002e5f; /* Verde principal */
+    color: white;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+.img-div{
+    width: 100px;
+    float: left;
+}
+
+.img{
+    width: 100%;
+}
+
+#images-div{
+    text-align: center;
+    width: 100%;
+    margin: 15px;
+}
+
+#images-section{
+    display: grid;
+    width: 100%;
+    grid-template-columns: repeat(4, 25%);
+
+}
+
+#destroy {
+    text-decoration: none;
+    font-weight: bold;
+}
+
+#logout_button{
+    background-color: rgb(186, 186, 186);
+    height: 30px;
+    
+    border-radius: 1px;
+}
+
+#logout_button:hover{
+    border-color: red;
+    background-color: white;
+
+}
+
+#destroy:hover{
+    color: red;
+}
+
+#eliminate {
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    text-decoration: none;
+}
+
+#eliminate_button {
+    background-color: rgb(135, 0, 0);
+    margin: 20px;
+    width: 80px;
+}
+
+
+#eliminate:hover {
+    font-weight: bold;
+}
+
+#eliminate_button:hover {
+    background-color: rgb(79, 1, 1);
+}
+
+
